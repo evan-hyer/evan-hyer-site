@@ -83,7 +83,7 @@ jobs:
         run: |
           [[ "$AWS_ACCOUNT_ID" =~ ^[0-9]{12}$ ]] || { echo 'Set AWS_ACCOUNT_ID'; exit 1; }
           [[ -n "$BUDGET_EMAIL" ]] || { echo 'Set BUDGET_EMAIL for budget notifications'; exit 1; }
-      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+      - uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: arn:aws:iam::${{ vars.AWS_ACCOUNT_ID }}:role/evan-hyer-site-github
           aws-region: ${{ env.AWS_REGION }}
